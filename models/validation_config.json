@@ -1,0 +1,16 @@
+{
+  "mango_threshold": 0.7699999999999999,
+  "invert_output": false,
+  "validation_accuracy": 1.0,
+  "validation_f1": 1.0,
+  "validation_recall": 1.0,
+  "validation_specificity": 1.0,
+  "target_mango_recall": 0.93,
+  "mango_mean_score": 0.9999745488166809,
+  "invalid_mean_score": 0.09109269827604294,
+  "gray_zone_max": 0.85,
+  "class_order": [
+    "invalid",
+    "mango"
+  ]
+}
